@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="styleL.css">
+</head>
+
+<body>
+    <div class="login-container">
+        <!-- Karakter -->
+        <div class="character">
+            <div class="face">
+                <!-- Blush effect -->
+                <div class="blush left"></div>
+                <div class="blush right"></div>
+
+                <div class="eyes">
+                    <div class="eye left-eye">
+                        <div class="pupil"></div>
+                    </div>
+                    <div class="eye right-eye">
+                        <div class="pupil"></div>
+                    </div>
+                </div>
+                <div class="mouth"></div>
+            </div>
+
+            <!-- Tangan -->
+            <div class="hands">
+                <div class="hand left"></div>
+                <div class="hand right"></div>
+            </div>
+        </div>
+
+        <!-- Form Login -->
+        <form class="login-form" id="loginForm">
+            <h2>Welcome Back! 👋</h2>
+
+            <div class="input-group">
+                <input type="text" id="username" required>
+                <label for="username">Username</label>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="password" required>
+                <label for="password">Password</label>
+            </div>
+
+            <button type="submit" class="login-btn">Login</button>
+        </form>
+
+        <!-- Floating Particles -->
+        <div class="floating-particles" id="particles"></div>
+    </div>
+
+</body>
+
+<script src="NaskahJawaL.js"></script>
+
+</html>
